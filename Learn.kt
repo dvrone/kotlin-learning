@@ -26,4 +26,13 @@ fun main(args: Array<String>) {
     
     val fooStringTemplate: String = "$fooString has ${fooString.length} characters"
     println(fooStringTemplate)
+    
+    val fooNullable: String? = "abc"
+
+	print("What is your name?: ")
+	val name: String = readln()
+	print("Okay, $name how old are you?: ")
+	var age: Int = readln().toInt()
+	println("Hello $name, you are $age y.o.")
+
 }
